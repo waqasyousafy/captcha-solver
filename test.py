@@ -28,12 +28,12 @@ for argument in CHROME_ARGUMENTS:
 driver = ChromiumPage(addr_or_opts=options)
 recaptchaSolver = RecaptchaSolver(driver)
 
-driver.get("https://www.google.com/recaptcha/api2/demo")
+driver.get("https://comainducer.com/contact-us/")
 
 t0 = time.time()
 recaptchaSolver.solveCaptcha()
 print(f"Time to solve the captcha: {time.time()-t0:.2f} seconds")
 
-driver.ele("#recaptcha-demo-submit").click()
+# driver.ele("#recaptcha-demo-submit").click()
 
 driver.close()

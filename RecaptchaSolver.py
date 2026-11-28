@@ -31,13 +31,15 @@ class RecaptchaSolver:
         Raises:
             Exception: If captcha solving fails or bot is detected
         """
-        
+        print("Starting captcha solving process...")
         # Handle main reCAPTCHA iframe
         self.driver.wait.ele_displayed(
             "@title=reCAPTCHA", timeout=self.TIMEOUT_STANDARD
         )
         time.sleep(0.1)
         iframe_inner = self.driver("@title=reCAPTCHA")
+        print(f"{iframe_inner.attrs.get('title', 'No title')} iframe found.")
+        print(f"Is solved: {self.is_solved()}")
 
         # Click the checkbox
         iframe_inner.wait.ele_displayed(
@@ -59,6 +61,11 @@ class RecaptchaSolver:
 
         if self.is_detected():
             raise Exception("Captcha detected bot behavior")
+
+        print("audio processing started")
+        print("audio processing started")
+        if not self.driver.eles("#audio-source"):
+                  return
 
         # Download and process audio
         iframe.wait.ele_displayed("#audio-source", timeout=self.TIMEOUT_STANDARD)
