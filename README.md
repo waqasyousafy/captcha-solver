@@ -12,6 +12,12 @@ This project is designed for browser automation experiments and internal QA work
 - optionally attempt to solve reCAPTCHA challenges using the audio challenge flow
 - review a list of URLs from CSV files and summarize which pages are loaded, skipped, or failed
 
+## Demo
+
+<video src="https://raw.githubusercontent.com/waqasyousafy/captcha-solver/main/screen-capture%20(3).webm" controls muted autoplay playsinline></video>
+
+[Open the demo video](https://github.com/waqasyousafy/captcha-solver/blob/main/screen-capture%20(3).webm)
+
 ## Repository structure
 
 - `url_review.py` — loads a URL, looks for CAPTCHA markers, and attempts to solve a detected challenge
